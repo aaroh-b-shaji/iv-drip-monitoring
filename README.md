@@ -94,6 +94,12 @@ iv-drip-monitoring/
 
 Academic IoT and Embedded Systems Project.
 
+## 📸 Project Prototype
+
+The developed prototype of the IoT-based IV Drip
+Monitoring System using ESP32, HX711 and IR sensor.
+
+![IV Drip Monitoring Prototype](iv-drip-monitoring-prototype.webp)
 ---
 
 **Note:** This project is developed as an academic prototype and is not intended to replace certified medical monitoring equipment.
