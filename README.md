@@ -119,9 +119,10 @@ flowchart TD
     F --> H[Green LED]
     F --> I[Red LED]
 
-    F --> J[Wi-Fi]
+    F --> J[WiFi]
     J --> K[Blynk IoT Cloud]
     K --> L[Mobile Monitoring]
+```
 ---
 
 **Note:** This project is developed as an academic prototype and is not intended to replace certified medical monitoring equipment.
