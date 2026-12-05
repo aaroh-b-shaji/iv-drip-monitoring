@@ -100,6 +100,28 @@ The developed prototype of the IoT-based IV Drip
 Monitoring System using ESP32, HX711 and IR sensor.
 
 ![IV Drip Monitoring Prototype](iv-drip-monitoring-prototype.webp.jpeg)
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A[IV Drip Monitoring System] --> B[ESP32]
+
+    B --> C[HX711 and Load Cell]
+    B --> D[IR Drop Sensor]
+    B --> E[Panic Button]
+
+    C --> F[ESP32 Processing]
+    D --> F
+    E --> F
+
+    F --> G[Buzzer]
+    F --> H[Green LED]
+    F --> I[Red LED]
+
+    F --> J[Wi-Fi]
+    J --> K[Blynk IoT Cloud]
+    K --> L[Mobile Monitoring]
 ---
 
 **Note:** This project is developed as an academic prototype and is not intended to replace certified medical monitoring equipment.
